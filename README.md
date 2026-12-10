@@ -1,75 +1,63 @@
-<div align="center">
-<div align="left">
- 
-```
-thelinuxguy-ssh@github
------------------
-OS: Arch (Primary) · Windows[VM] (for no privacy) · OSX[VM] (for feeling dumb)
-Role: Server Administrator · Full-Stack Developer · Freelancer
-Desktop Environment: Hyprland · GNOME
-Shell: ZSH
-Editor: Neovim · VSCodium
-Theme: Matrix Dark
-Lang: JS · TS · BASH
-FW: React · React Native · Next.js · Three.js
-Stack: Nginx · Supabase · Postgres · Docker
-Projects: SkillHiive · HyprFect · DarwinX · Start-Page · Unite.Do
-Mode: Building SkillHiive · Freelancing · Privacy
-Music: Soundtracks · Phonk · Soul
-```
-</div>
+<!-- Artwork is generated: edit scripts/build_assets.py, then run `python3 scripts/build_assets.py` -->
 
-[![Instagram](https://img.shields.io/badge/Instagram-ffffff?style=for-the-badge&logo=instagram&logoColor=black)](https://instagram.com/the.linuxguy)
-[![Website](https://img.shields.io/badge/Website-ffffff?style=for-the-badge&logo=todoist&logoColor=black)](https://linuxguy.tech)
-[![Followers](https://img.shields.io/github/followers/thelinuxguy-ssh?style=for-the-badge&color=ffffff&labelColor=0c0c0e&label=FOLLOWERS)](https://github.com/thelinuxguy-ssh?tab=followers)
-[![Status](https://img.shields.io/badge/STATUS-Building-ffffff?style=for-the-badge&labelColor=0c0c0e)](#)
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Rohan Sharma, full stack developer, TheLinuxGuy. Building client websites since 2021, for 20+ businesses in India and overseas. Taking on new projects."/>
+</p>
 
-<sub>currently building <a href="https://github.com/TheLinuxGuy-ssh/SkillHive-Mobile"><b>SkillHiive</b></a> — a community platform with a non-algorithmic feed, work rooms, self-hosted end to end</sub>
+<p align="center">
+  <a href="https://cal.com/thelinuxguy/30min"><img src="assets/btn-call.svg" height="38" alt="Book a call"/></a>
+  <a href="https://linuxguy.tech"><img src="assets/btn-site.svg" height="38" alt="linuxguy.tech"/></a>
+  <a href="https://linkedin.com/in/thelinuxguy-ssh"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/the.linuxguy"><img src="assets/btn-instagram.svg" height="38" alt="Instagram"/></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="assets/terminal.svg" width="49.4%" alt="Arch, Hyprland, zsh, Neovim. TypeScript, Next.js, React Native, Three.js, Nginx, Docker, Postgres, Supabase."/>
+  <a href="https://github.com/TheLinuxGuy-ssh/HyprFect"><img src="assets/desktop.gif" width="49.4%" alt="HyprFect, my Hyprland desktop"/></a>
+</p>
 
-<br>
+<p align="center">
+  <img src="assets/label-work.svg" width="100%" alt="Selected work"/>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<div align="center"><sub><b>~/desktop</b></sub></div>
-<img src="https://github.com/TheLinuxGuy-ssh/TheLinuxGuy-ssh/raw/main/hyprfect.gif" width="100%" alt="hyprland rice"/>
-</td>
-<td width="50%" valign="top">
-<div align="center"><sub><b>~/stats</b></sub></div>
- 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=TheLinuxGuy-ssh&rank_icon=percentile&hide_title=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=TheLinuxGuy-ssh&rank_icon=percentile&hide_title=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<div align="center"><sub><b>~/wpm</b></sub></div>
-<a href="https://monkeytype.com/profile/TheLinuxGuy-ssh"><img src="https://raw.githubusercontent.com/TheLinuxGuy-ssh/TheLinuxGuy-ssh/refs/heads/main/profile/monkeytype.svg" height="100%" width="100%" alt="monkeytype stats"/></a>
-</td>
-<td width="50%" valign="top">
-<div align="center"><sub><b>~/languages</b></sub></div>
-<img src="https://raw.githubusercontent.com/TheLinuxGuy-ssh/TheLinuxGuy-ssh/main/profile/top-langs.svg" width="100%" alt="top langs"/>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://skillhiive.com"><img src="assets/card-skillhiive.svg" width="100%" alt="SkillHiive: a community platform that values presence over performance, with a feed that has no ranking algorithm, live video work rooms and a self-hosted backend."/></a>
+</p>
 
-<br>
+<p align="center">
+  <a href="https://github.com/Starwalk-Datacentre/starwalk-ca"><img src="assets/card-starwalk.svg" width="49.4%" alt="StarWalk CA: certificates for internal Linux servers that renew themselves over SSH."/></a>
+  <a href="https://github.com/ValenceOSS/Valence"><img src="assets/card-valence.svg" width="49.4%" alt="Valence, as a contributor: self-hosted streaming for your own library."/></a>
+</p>
 
-### `~/builds` <sub>// pinned below, full list on the repos tab</sub>
+<p align="center">
+  <a href="https://github.com/TheLinuxGuy-ssh/Mom.exe"><img src="assets/card-mom.svg" width="49.4%" alt="Mom.exe: your mom, but as an executable. Plans your day around classes, meals, deadlines and sleep."/></a>
+  <a href="https://github.com/TheLinuxGuy-ssh/HyprAesthetic"><img src="assets/card-hypraesthetic.svg" width="49.4%" alt="HyprAesthetic: re-skin your whole Hyprland desktop with one command."/></a>
+</p>
 
-| repo | what it is | stack |
-|---|---|---|
-| **[SkillHive-Mobile](https://github.com/TheLinuxGuy-ssh/SkillHive-Mobile)** | community + learning platform, self-hosted backend, real-time video rooms | React Native · Expo · LiveKit · Supabase |
-| **[Portfolio](https://github.com/thelinuxguy-ssh/portfolio)** | Portfolio Website with 100/100 across every Lighthouse metric | SvelteKit · Vite |
-| **[DarwinX](https://github.com/TheLinuxGuy-ssh/DarwinX)** | macOS, simulated, in the browser, for free | React · JavaScript |
-| **[HyprFect](https://github.com/TheLinuxGuy-ssh/HyprFect)** | the rice pictured above | QML · Hyprland · GLSL |
-| **[Start-Page](https://github.com/TheLinuxGuy-ssh/TLG-Start-Page)** | a browser start page from the future | Next.JS · Docker · Typescript |
+<p align="center">
+  <img src="assets/label-more.svg" width="100%" alt="Also built"/>
+</p>
 
-<br>
+<p align="center">
+  <a href="https://github.com/TheLinuxGuy-ssh/Duskmeter"><img src="assets/mini-duskmeter.svg" width="24.2%" alt="Duskmeter: corrected light pollution estimates"/></a>
+  <a href="https://github.com/TheLinuxGuy-ssh/DarwinX"><img src="assets/mini-darwinx.svg" width="24.2%" alt="DarwinX: macOS in your browser"/></a>
+  <a href="https://github.com/TheLinuxGuy-ssh/Portfolio"><img src="assets/mini-portfolio.svg" width="24.2%" alt="Portfolio, built with SvelteKit"/></a>
+  <a href="https://github.com/TheLinuxGuy-ssh/TLG-Start-Page"><img src="assets/mini-startpage.svg" width="24.2%" alt="Start Page for your browser"/></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/label-activity.svg" width="100%" alt="Activity"/>
+</p>
 
-<sub>Self-hosted Infra · Privacy first · Arch BTW</sub>
+<p align="center">
+  <img src="profile/stats.svg" width="49.4%" alt="GitHub contribution stats"/>
+  <img src="profile/top-langs.svg" width="49.4%" alt="Most used languages"/>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://monkeytype.com/profile/TheLinuxGuy-ssh"><img src="assets/card-typing.svg" width="100%" alt="Typing speed: 111 words per minute, 92% accuracy, top 12.54% on Monkeytype"/></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Self-hosted infra, privacy first, Arch by the way"/>
+</p>

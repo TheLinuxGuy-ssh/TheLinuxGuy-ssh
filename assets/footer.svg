@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="36" viewBox="0 0 880 36" role="img" aria-label="Self-hosted infra, privacy first, Arch by the way"><style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E8E3D8; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+.trace { animation: trace 10s linear infinite; }
+@keyframes trace { to { stroke-dashoffset: -1000; } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+.blink { animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+</style><text x="440" y="22" class="mono" font-size="12" font-weight="400" text-anchor="middle" style="fill:#8B93A1" >self-hosted infra  ·  privacy first  ·  arch btw</text><line x1="2" y1="18" x2="238" y2="18" stroke="#5FBF87" stroke-opacity=".35"/><line x1="642" y1="18" x2="878" y2="18" stroke="#5FBF87" stroke-opacity=".35"/></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="34" viewBox="0 0 880 34" role="img" aria-label="~/selected-work"><style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E8E3D8; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+.trace { animation: trace 10s linear infinite; }
+@keyframes trace { to { stroke-dashoffset: -1000; } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+.blink { animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+</style><text x="2" y="23" class="mono" font-size="14" font-weight="700" text-anchor="start" style="fill:#5FBF87" >~/selected-work</text><line x1="147.0" y1="18.5" x2="878" y2="18.5" stroke="#5FBF87" stroke-opacity=".35"/><circle cx="876" cy="18.5" r="3" fill="#5FBF87"/></svg>

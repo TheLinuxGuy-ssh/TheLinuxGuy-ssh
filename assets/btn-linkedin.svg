@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="38" viewBox="0 0 108 38" role="img" aria-label="LinkedIn"><style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E8E3D8; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+.trace { animation: trace 10s linear infinite; }
+@keyframes trace { to { stroke-dashoffset: -1000; } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+.blink { animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+</style><rect x="1" y="1" width="106" height="36" rx="8" fill="#161B24" stroke="#2A313D"/><text x="54.0" y="24" font-size="13.5" font-weight="600" text-anchor="middle" style="fill:#E8E3D8" >LinkedIn</text></svg>
