@@ -12,7 +12,7 @@ from theme import (BG, BORDER, ACCENT, MUTED, PANEL, SAND, STEEL, TEXT,
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
 # Typing stats, from monkeytype.com/profile/TheLinuxGuy-ssh
-WPM, ACCURACY, PERCENTILE = "111", "92%", "12.54%"
+WPM, ACCURACY, PERCENTILE = "120", "95%", "8%"
 
 
 def save(name, content):

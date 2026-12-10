@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-  <a href="https://monkeytype.com/profile/TheLinuxGuy-ssh"><img src="assets/card-typing.svg" width="100%" alt="Typing speed: 111 words per minute, 92% accuracy, top 12.54% on Monkeytype"/></a>
+  <a href="https://monkeytype.com/profile/TheLinuxGuy-ssh"><img src="assets/card-typing.svg" width="100%" alt="Typing speed: 120 words per minute, 95% accuracy, top 8% on Monkeytype"/></a>
 </p>
 
 <p align="center">
