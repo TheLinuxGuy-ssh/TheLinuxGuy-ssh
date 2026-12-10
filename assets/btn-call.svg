@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="140" height="38" viewBox="0 0 140 38" role="img" aria-label="Book a call"><style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E8E3D8; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
-.trace { animation: trace 10s linear infinite; }
+.trace { animation: trace 40s linear infinite; }
 @keyframes trace { to { stroke-dashoffset: -1000; } }
 .pulse { animation: pulse 2.4s ease-in-out infinite; }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }

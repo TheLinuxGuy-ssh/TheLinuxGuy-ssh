@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="214" height="70" viewBox="0 0 214 70" role="img" aria-label="Portfolio: SvelteKit, built for speed"><style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E8E3D8; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
-.trace { animation: trace 10s linear infinite; }
+.trace { animation: trace 40s linear infinite; }
 @keyframes trace { to { stroke-dashoffset: -1000; } }
 .pulse { animation: pulse 2.4s ease-in-out infinite; }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
@@ -10,4 +10,4 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helve
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; }
 }
-</style><rect x="1" y="1" width="212" height="68" rx="10" fill="#161B24" stroke="#2A313D" stroke-width="1"/><rect x="1" y="1" width="212" height="68" rx="10" fill="none" stroke="#5FBF87" stroke-width="1.5" pathLength="1000" stroke-dasharray="130 870" stroke-linecap="round" class="trace" style="animation-delay:-4s"/><text x="16" y="31" font-size="15" font-weight="700" text-anchor="start" style="fill:#E8E3D8" >Portfolio</text><text x="16" y="51" font-size="11" font-weight="400" text-anchor="start" style="fill:#8B93A1" >SvelteKit, built for speed</text><text x="200" y="30" font-size="13" font-weight="400" text-anchor="end" style="fill:#5FBF87" >↗</text></svg>
+</style><rect x="1" y="1" width="212" height="68" rx="10" fill="#161B24" stroke="#2A313D" stroke-width="1"/><rect x="1" y="1" width="212" height="68" rx="10" fill="none" stroke="#5FBF87" stroke-width="1" stroke-opacity=".22" pathLength="1000" stroke-dasharray="130 870" stroke-linecap="round" class="trace" style="animation-delay:-4s"/><text x="16" y="31" font-size="15" font-weight="700" text-anchor="start" style="fill:#E8E3D8" >Portfolio</text><text x="16" y="51" font-size="11" font-weight="400" text-anchor="start" style="fill:#8B93A1" >SvelteKit, built for speed</text><text x="200" y="30" font-size="13" font-weight="400" text-anchor="end" style="fill:#5FBF87" >↗</text></svg>

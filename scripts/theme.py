@@ -16,7 +16,7 @@ MONO = "ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospa
 CSS = f"""
 text {{ font-family: {SANS}; fill: {TEXT}; }}
 .mono {{ font-family: {MONO}; }}
-.trace {{ animation: trace 10s linear infinite; }}
+.trace {{ animation: trace 40s linear infinite; }}
 @keyframes trace {{ to {{ stroke-dashoffset: -1000; }} }}
 .pulse {{ animation: pulse 2.4s ease-in-out infinite; }}
 @keyframes pulse {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: .3; }} }}
@@ -41,10 +41,10 @@ def svg(w, h, body, label, css=""):
 
 
 def frame(w, h, delay=0, accent=ACCENT, fill=PANEL, rx=12):
-    """Window background with a light that slowly travels around the border."""
+    """Window background with a very faint glint that drifts around the border."""
     geo = f'x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{rx}"'
     return (f'<rect {geo} fill="{fill}" stroke="{BORDER}" stroke-width="1"/>'
-            f'<rect {geo} fill="none" stroke="{accent}" stroke-width="1.5" pathLength="1000" '
+            f'<rect {geo} fill="none" stroke="{accent}" stroke-width="1" stroke-opacity=".22" pathLength="1000" '
             f'stroke-dasharray="130 870" stroke-linecap="round" class="trace" '
             f'style="animation-delay:-{delay}s"/>')
 
