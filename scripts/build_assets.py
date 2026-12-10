@@ -174,7 +174,7 @@ def project(name, shot, path, tag, title, lines, tags, delay):
 
 
 def projects():
-    project("starwalk", "starwalk", "~/work/starwalk-ca", "v1.2.0", "StarWalk CA",
+    project("starwalk", "starwalk", "~/work/starwalk-ca", "v1.2.1", "StarWalk CA",
             ["Certificates for internal Linux servers that renew",
              "themselves, over the SSH you already have."],
             ["Shell", "X.509", "mTLS", "auto-rollback"], delay=1)
